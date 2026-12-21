@@ -1,0 +1,23 @@
+# Generated artifacts and local inputs
+/runs/
+/.cache/
+/data/
+/weights/
+.venv/
+__pycache__/
+*.py[cod]
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.npy
+*.bin
+*.vcf*
+*.pkl
+*.pem
+.env*
+*.key
+*.log
+.DS_Store
+.idea/
+.vscode/

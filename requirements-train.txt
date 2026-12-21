@@ -1,0 +1,7 @@
+-r requirements.txt
+scipy>=1.13.0
+scikit-learn>=1.4.2
+torch>=2.5,<3
+lightgbm>=4.3,<5
+catboost>=1.2.8
+tabpfn>=2.0,<3

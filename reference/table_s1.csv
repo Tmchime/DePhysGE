@@ -1,0 +1,32 @@
+model,category,r_2018_2024,r_2025
+DePhysGE,Proposed model,0.3193,0.4920
+DePhysGE (Fixed Prior),Model variant,0.3187,0.4926
+DePhysGE-CoupledPhys,Mechanistic comparison,0.3179,0.4918
+DePhysGE-DualLinMain,Structural comparison,0.3188,0.4920
+DePhysGE-NoRAG (Static),Model variant,0.3183,0.4905
+GBLUP,External baseline,0.2558,0.4364
+GBLUP-G×E,External baseline,0.2772,0.4471
+RKHS-G×E,External baseline,0.3000,0.4830
+BayesB,External baseline,0.2350,0.4107
+CatBoost,External baseline,0.2835,0.4413
+LightGBM,External baseline,0.2913,0.4617
+TabM,External baseline,0.2808,0.4518
+mm + ZSEMF,External baseline,0.1193,0.0782
+MegaSEM,External baseline,0.2514,0.4048
+MK-GE (Raw),Raw kernel model,0.3082,0.4912
+MK-GE,Component,0.3102,0.4904
+SymAMMI,Component,0.2955,0.4597
+DePhys-ODE,Component,0.2834,0.4676
+DualRAG,Component,0.2982,0.4722
+CoupledPhys-ODE,Component variant,0.2832,0.4645
+SymAMMI-LinMain,Component variant,0.2879,0.4571
+DePhysGE w/o MK-GE,Shrinkage ablation,0.3117,0.4817
+DePhysGE w/o SymAMMI,Shrinkage ablation,0.3166,0.4936
+DePhysGE w/o DePhys-ODE,Shrinkage ablation,0.3180,0.4929
+DePhysGE w/o DualRAG,Shrinkage ablation,0.3187,0.4899
+DePhysGE w/o Imputation (FrozenW),Shrinkage ablation,0.3178,0.4899
+DePhysGE w/o Imputation (Reweight),Shrinkage ablation,0.3178,0.4898
+DePhysGE w/o MK-GE (Prior),Fixed-prior ablation,0.3109,0.4799
+DePhysGE w/o SymAMMI (Prior),Fixed-prior ablation,0.3156,0.4936
+DePhysGE w/o DePhys-ODE (Prior),Fixed-prior ablation,0.3176,0.4929
+DePhysGE w/o DualRAG (Prior),Fixed-prior ablation,0.3181,0.4909
